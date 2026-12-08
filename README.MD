@@ -1,12 +1,12 @@
-## Proyecto de Automatización QA - SauceDemo
+# Proyecto de Automatización QA - SauceDemo
 
-Proyecto de automatización de las pruebas funcionales de la plataforma **SauceDemo**, desarrollado en la que se utiliza **Python, Selenium WebDriver y Pytest**.
+Proyecto de automatización de pruebas funcionales sobre la plataforma **SauceDemo**, desarrollado utilizando **Python, Selenium WebDriver y Pytest**.
 
 # Propósito
 
-El objetivo del proyecto es automatizar diferentes casos de prueba sobre la plataforma SauceDemo, validando el funcionamiento del inicio de sesión, con usuario y contraseña validad, la navegación por el catálogo de los productos y la interacción con el carrito de compras.
+El objetivo del proyecto es automatizar diferentes casos de prueba sobre la plataforma SauceDemo, verificando el funcionamiento del inicio de sesión, la navegación por el catálogo de productos y la interacción con el carrito de compras.
 
-Por otro lado, el proyecto incorpora mecanismos de registro de ejecución, generación de reportes HTML y captura automática de evidencia ante fallos.
+Además, el proyecto incorpora mecanismos de registro de ejecución, generación de reportes HTML y captura automática de evidencia ante fallos.
 
 ## Tecnologías utilizadas
 
