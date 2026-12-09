@@ -9,24 +9,17 @@ class LoginPage:
         self.wait = WebDriverWait(driver, 10)
 
     def ingresar_usuario(self, usuario):
-        campo_usuario = self.wait.until(
-            EC.visibility_of_element_located((By.ID, "user-name"))
-        )
-        campo_usuario.clear()
-        campo_usuario.send_keys(usuario)
-        return self
+        self.wait.until(EC.presence_of_element_located((By.ID,"user-name"))).send_keys(usuario)
 
     def ingresar_password(self, password):
-        campo_password = self.driver.find_element(By.ID, "password")
-        campo_password.clear()
-        campo_password.send_keys(password)
-        return self
+        self.driver.find_element(By.ID,"password").send_keys(password)
 
     def hacer_click_login(self):
-        boton_login = self.wait.until(
-            EC.element_to_be_clickable((By.ID, "login-button"))
-        )
-        boton_login.click()
+        self.driver.find_element(By.ID,"login-button").click()
+
+    def obtener_mensaje_error(self):
+        texto_error = self.wait.until(EC.visibility_of_element_located((By.CSS_SELECTOR,".error > h3")))
+        return texto_error.text
 
     def login(self, usuario, password):
         self.ingresar_usuario(usuario)
