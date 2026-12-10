@@ -1,0 +1,47 @@
+2026-12-09 23:09:00,635 INFO automatizacion_zule - Inicializando la prueba de Inventario
+2026-12-09 23:09:00,635 INFO automatizacion_zule - Ingresando a la pagina web
+2026-12-09 23:09:01,509 INFO automatizacion_zule - Ingresando credenciales para iniciar sesion
+2026-12-09 23:09:01,909 INFO automatizacion_zule - Sesion iniciada correctamente
+2026-12-09 23:09:01,986 INFO automatizacion_zule - Productos de la pagina web capturados
+2026-12-09 23:09:01,986 INFO automatizacion_zule - Prueba de cantidad de productos validada
+2026-12-09 23:09:02,046 INFO automatizacion_zule - Prueba de integradad de la informacion de los productos validada
+2026-12-09 23:09:02,083 INFO automatizacion_zule - Prueba de visibilidad del menu en la pagina validada
+2026-12-09 23:09:12,126 ERROR automatizacion_zule - Error durante la prueba de Inventario
+Traceback (most recent call last):
+  File "D:\Zule\preentrega\tests\test_inventory.py", line 31, in test_inventory
+    assert inventory_page.filtro_visible()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Zule\preentrega\pages\inventory_page.py", line 29, in filtro_visible
+    filtro = self.driver.find_element(By.ID,"product_sort_container")
+  File "D:\Zule\preentrega\.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 1011, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Zule\preentrega\.venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 569, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "D:\Zule\preentrega\.venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 234, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"css selector","selector":"[id="product_sort_container"]"}
+  (Session info: chrome=158.0.8127.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6a29e2c85]
+	(No symbol) [0x7ff6a28e4b20]
+	(No symbol) [0x7ff6a2754313]
+	(No symbol) [0x7ff6a2f5fb11]
+	(No symbol) [0x7ff6a2f5fd6c]
+	(No symbol) [0x7ff6a2f8e117]
+	(No symbol) [0x7ff6a2788551]
+	(No symbol) [0x7ff6a276d3f1]
+	(No symbol) [0x7ff6a276e723]
+	(No symbol) [0x7ff6a2e46cdf]
+	(No symbol) [0x7ff6a2e683b8]
+	(No symbol) [0x7ff6a2e5ca88]
+	(No symbol) [0x7ff6a2b0aede]
+	(No symbol) [0x7ff6a28f4003]
+	(No symbol) [0x7ff6a28eebd4]
+	(No symbol) [0x7ff6a28eed64]
+	(No symbol) [0x7ff6a28d796c]
+	(No symbol) [0x7ffea2de7374]
+	(No symbol) [0x7ffea2fdcc91]
+

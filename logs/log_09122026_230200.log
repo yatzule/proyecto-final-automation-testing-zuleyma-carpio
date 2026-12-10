@@ -1,0 +1,10 @@
+2026-12-09 23:02:04,105 INFO automatizacion_zule - Inicializando la prueba de Inventario
+2026-12-09 23:02:04,106 INFO automatizacion_zule - Ingresando a la pagina web
+2026-12-09 23:02:04,642 INFO automatizacion_zule - Ingresando credenciales para iniciar sesion
+2026-12-09 23:02:05,124 INFO automatizacion_zule - Sesion iniciada correctamente
+2026-12-09 23:02:05,124 ERROR automatizacion_zule - Error durante la prueba de Inventario
+Traceback (most recent call last):
+  File "D:\Zule\preentrega\tests\test_inventory.py", line 18, in test_inventory
+    productos = inventory_page.obtener_productos()
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'InventoryPage' object has no attribute 'obtener_productos'
